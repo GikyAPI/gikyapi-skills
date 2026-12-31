@@ -4,7 +4,7 @@
     "name": "Giky API",
     "url": "https://gikyapi.com"
   },
-  "description": "26 Multimodal Generative Media Agent Skills for Claude Code, Cursor, Codex, Gemini CLI, TypingMind, and OpenClaw powered by Giky API (54 live image, video, music & 3D models).",
+  "description": "26 Multimodal Generative Media Agent Skills for Claude Code, Cursor, Codex, Gemini CLI, TypingMind, and OpenClaw powered by Giky API (103 live image, video, music, voice & 3D models).",
   "license": "MIT",
   "skills": [
     {

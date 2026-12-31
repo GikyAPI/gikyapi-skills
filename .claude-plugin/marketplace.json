@@ -1,0 +1,41 @@
+{
+  "name": "gikyapi-skills",
+  "owner": {
+    "name": "Giky API",
+    "email": "support@gikyapi.com",
+    "url": "https://gikyapi.com"
+  },
+  "metadata": {
+    "description": "26 Multimodal Generative Media Agent Skills for Claude Code, Cursor, Codex, Gemini CLI & OpenClaw powered by Giky API (103 live image, video, music, voice & 3D models via 1 key).",
+    "version": "1.1.0",
+    "homepage": "https://gikyapi.com/?utm_source=claude_marketplace&utm_medium=skills"
+  },
+  "plugins": [
+    {
+      "name": "giky-media-studio",
+      "source": "./",
+      "description": "Generate AI videos (Wan 3.0, MiniMax H3, Kling 4.0, Seedance 2.5, Veo 3.1, Sora 2), images (Nano Banana 3, Seedream 5 Pro), music (Suno V5), voiceovers & 3D (.GLB) via Giky API MCP & CLI.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Giky API",
+        "email": "support@gikyapi.com"
+      },
+      "homepage": "https://gikyapi.com/models/",
+      "repository": "https://github.com/GikyAPI/gikyapi-skills",
+      "license": "MIT",
+      "keywords": [
+        "ai-video",
+        "ai-image",
+        "ai-music",
+        "3d-generation",
+        "mcp",
+        "gikyapi",
+        "seedance",
+        "kling",
+        "veo",
+        "suno",
+        "nano-banana"
+      ]
+    }
+  ]
+}

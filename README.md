@@ -1,6 +1,14 @@
 # Giky API — Generative Media Skills for AI Agents (`gikyapi-skills`)
 
-**26 production-ready Agent Skills (`SKILL.md`)** for **Claude Code, Codex, Cursor, Gemini CLI, TypingMind, LobeHub, and OpenClaw/ClawHub** — powered by **[Giky API](https://gikyapi.com/)** (**54 live image, video, music & 3D generation models** through one prepaid pay-as-you-go API and hosted MCP server `https://gikyapi.com/mcp`).
+**26 production-ready Agent Skills (`SKILL.md`)** for **Claude Code, Codex, Cursor, Gemini CLI, TypingMind, LobeHub, and OpenClaw/ClawHub** — powered by **[Giky API](https://gikyapi.com/?utm_source=github&utm_medium=gikyapi_skills)** (**103 live image, video, music, voice & 3D generation models** through one prepaid pay-as-you-go API and hosted MCP server `https://gikyapi.com/mcp`).
+
+## 30-Second Free API Key Setup & Troubleshooting
+
+1. Sign up free at **[gikyapi.com/register](https://gikyapi.com/register/?utm_source=github&utm_medium=gikyapi_skills)** (**20 free starter credits = `$0.20`**, no credit card required).
+2. Open **Dashboard → API Keys**, create a `giky_...` key, and export `GIKY_API_KEY="giky_..."` (or authorize via OAuth when using the hosted MCP server).
+3. **Troubleshooting**:
+   - **Missing / HTTP 401 `GIKY_API_KEY`**: Verify `GIKY_API_KEY` is exported in your shell/MCP client config (do not leave placeholders like `YOUR_API_KEY`).
+   - **HTTP 402 Insufficient Balance**: Free `$0.20` credits run Wan 3.0 480p (`$0.1786`), Nano Banana 3 (`$0.0286`), 3-Step E-Commerce Studio (`$0.14`), Suno V5 (`$0.0857`), and AI Voiceover TTS (`$0.0171`). Top up pay-as-you-go from `$5` (credits never expire) at [gikyapi.com/pricing](https://gikyapi.com/pricing/?utm_source=github&utm_medium=gikyapi_skills).
 
 ## Quick Install
 
@@ -63,7 +71,7 @@ node giky-cli.mjs setup mcp --client all --mode hosted
 ## Links
 
 - Official Website: https://gikyapi.com/
-- Live Model Catalog (54 models): https://gikyapi.com/models/
+- Live Model Catalog (103 models): https://gikyapi.com/models/
 - Hosted MCP Server: https://gikyapi.com/mcp-server/
 - MCP Server & CLI Repo: https://github.com/GikyAPI/gikyapi-mcp
 - Support: support@gikyapi.com
